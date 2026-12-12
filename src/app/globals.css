@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/*
+ * Cores da marca Kynar. A principal é o vinho #70262E (marca-700).
+ * Use nas telas como: bg-marca-700, text-marca-700, border-marca-200 etc.
+ */
+@theme {
+  --color-marca-50: #fbf4f5;
+  --color-marca-100: #f5e4e6;
+  --color-marca-200: #ecc9cd;
+  --color-marca-300: #dda1a8;
+  --color-marca-400: #c76f7a;
+  --color-marca-500: #ad4955;
+  --color-marca-600: #8f3540;
+  --color-marca-700: #70262e;
+  --color-marca-800: #5c2027;
+  --color-marca-900: #4a1b20;
+  --color-marca-950: #2b0c10;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--color-zinc-50);
+  color: var(--color-zinc-900);
+}
